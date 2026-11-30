@@ -1,0 +1,209 @@
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff8ef;
+    color: #222;
+}
+
+/* Navigation Bar */
+header {
+    background-color: #001d30;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.logo {
+    font-family: Georgia, serif;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    font-size: 16px;
+}
+
+nav a:hover,
+nav a.active {
+    background-color: #b71925;
+    border-radius: 8px;
+}
+
+/* Welcome Section */
+.hero {
+    background-image:
+        linear-gradient(
+            rgba(0, 0, 0, 0.25),
+            rgba(0, 0, 0, 0.35)
+        ),
+        url("images/samoa-beach.jpg");
+
+    background-size: cover;
+    background-position: center;
+    min-height: 400px;
+    display: flex;
+    align-items: center;
+    padding: 50px 10%;
+    color: white;
+}
+
+.hero-content {
+    max-width: 650px;
+    text-align: center;
+}
+
+.hero h1 {
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: 75px;
+    margin-bottom: 10px;
+}
+
+.hero h2 {
+    font-family: Georgia, serif;
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 20px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+/* Explore Button */
+.button {
+    display: inline-block;
+    background-color: #b71925;
+    color: white;
+    padding: 14px 28px;
+    text-decoration: none;
+    border-radius: 25px;
+    font-size: 18px;
+}
+
+.button:hover {
+    background-color: #8b1019;
+}
+
+/* Cultural Cards */
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 40px 5%;
+}
+
+.card {
+    background-color: #f2e1ce;
+    width: 33.33%;
+    text-align: center;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card h2 {
+    background-color: #800b12;
+    color: white;
+    padding: 12px;
+    font-family: Georgia, serif;
+}
+
+.card p {
+    padding: 20px;
+    font-size: 17px;
+    line-height: 1.5;
+}
+
+/* Samoan Proverb */
+.proverb {
+    background-color: #850d16;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+.proverb h2 {
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: 36px;
+    margin-bottom: 12px;
+}
+
+.proverb p {
+    font-size: 20px;
+}
+
+/* Footer */
+footer {
+    background-color: #001d30;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 25px 5%;
+    flex-wrap: wrap;
+}
+
+/* Mobile Screen */
+@media (max-width: 768px) {
+    header {
+        justify-content: center;
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    .hero {
+        justify-content: center;
+        padding: 50px 5%;
+    }
+
+    .hero h1 {
+        font-size: 48px;
+    }
+
+    .hero h2 {
+        font-size: 28px;
+    }
+
+    .cards {
+        flex-direction: column;
+    }
+
+    .card {
+        width: 100%;
+    }
+
+    .proverb h2 {
+        font-size: 27px;
+    }
+}
