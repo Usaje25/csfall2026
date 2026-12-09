@@ -1,0 +1,558 @@
+
+/* GENERAL STYLING */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff8ef;
+    color: #222;
+    line-height: 1.6;
+}
+
+/* NAVIGATION BAR */
+
+header {
+    background-color: #001d30;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-family: Georgia, serif;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 14px;
+    border-radius: 7px;
+}
+
+nav a:hover,
+nav a.active {
+    background-color: #b71925;
+}
+
+/* HOMEPAGE HERO */
+
+.hero {
+    background-image:
+        linear-gradient(
+            rgba(0, 0, 0, 0.25),
+            rgba(0, 0, 0, 0.4)
+        ),
+        url("images/samoa-beach.jpg");
+
+    background-size: cover;
+    background-position: center;
+    min-height: 400px;
+    display: flex;
+    align-items: center;
+    padding: 50px 10%;
+    color: white;
+}
+
+.hero-content {
+    max-width: 650px;
+    text-align: center;
+}
+
+.hero h1 {
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: 75px;
+}
+
+.hero h2 {
+    font-family: Georgia, serif;
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 20px;
+    margin-bottom: 25px;
+}
+
+.button {
+    display: inline-block;
+    background-color: #b71925;
+    color: white;
+    padding: 14px 28px;
+    text-decoration: none;
+    border-radius: 25px;
+}
+
+.button:hover {
+    background-color: #8b1019;
+}
+
+/* HOMEPAGE CARDS */
+
+.cards {
+    display: flex;
+    gap: 25px;
+    padding: 40px 5%;
+}
+
+.card {
+    background-color: #f2e1ce;
+    flex: 1;
+    min-width: 0;
+    text-align: center;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card h2 {
+    background-color: #800b12;
+    color: white;
+    padding: 12px;
+    font-family: Georgia, serif;
+}
+
+.card p {
+    padding: 20px;
+}
+
+/* HOMEPAGE PROVERB */
+
+.proverb {
+    background-color: #850d16;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+.proverb h2 {
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: 36px;
+    margin-bottom: 12px;
+}
+
+.proverb p {
+    font-size: 20px;
+}
+
+/* PAGE BANNERS */
+
+.page-banner {
+    height: 260px;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 20px;
+}
+
+.page-banner h1 {
+    font-family: Georgia, serif;
+    font-size: 55px;
+    font-style: italic;
+    text-shadow: 2px 2px 5px black;
+}
+
+.page-banner p {
+    font-family: Georgia, serif;
+    font-size: 24px;
+    text-shadow: 1px 1px 4px black;
+}
+
+/* INDIVIDUAL BANNER IMAGES */
+
+.about-banner {
+    background-image:
+        linear-gradient(#0003, #0005),
+        url("images/about-banner.jpg");
+}
+
+.culture-banner {
+    background-image:
+        linear-gradient(#0004, #0007),
+        url("images/dance-banner.jpg");
+}
+
+.traditions-banner {
+    background-image:
+        linear-gradient(#0004, #0007),
+        url("images/traditions-banner.jpg");
+}
+
+.food-banner {
+    background-image:
+        linear-gradient(#0004, #0007),
+        url("images/food-banner.jpg");
+}
+
+.contact-banner {
+    background-image:
+        linear-gradient(#0003, #0006),
+        url("images/contact-banner.jpg");
+}
+
+/* MAIN CONTENT */
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 35px 25px;
+}
+
+.container h2 {
+    font-family: Georgia, serif;
+    color: #850d16;
+    margin-bottom: 12px;
+}
+
+.container p {
+    margin-bottom: 15px;
+}
+
+/* ABOUT SAMOA */
+
+.about-intro {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.about-intro div {
+    flex: 1;
+}
+
+.about-intro img {
+    width: 45%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.facts-section {
+    margin-bottom: 30px;
+}
+
+/* TABLES */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+th {
+    background-color: #850d16;
+    color: white;
+    padding: 12px;
+    text-align: left;
+}
+
+td {
+    border: 1px solid #d0c0b0;
+    padding: 12px;
+}
+
+tr:nth-child(even) {
+    background-color: #f5e8d9;
+}
+
+.history {
+    background-color: #f4e5d4;
+    padding: 25px;
+    border-radius: 12px;
+    margin-top: 25px;
+}
+
+/* CULTURE PAGE */
+
+.culture-row {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding: 25px 0;
+    border-bottom: 1px solid #d6c4b0;
+}
+
+.culture-row img {
+    width: 40%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.culture-row div {
+    flex: 1;
+}
+
+.culture-row h2 {
+    font-size: 28px;
+}
+
+/* TRADITIONS PAGE */
+
+.tradition-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.tradition-card {
+    background-color: #f2e1ce;
+    text-align: center;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.tradition-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}
+
+.tradition-card h2 {
+    background-color: #850d16;
+    color: white;
+    padding: 12px;
+    margin: 0;
+}
+
+.tradition-card p {
+    padding: 18px;
+}
+
+/* FOOD PAGE */
+
+.food-intro {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.food-layout {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 25px;
+    align-items: start;
+}
+
+.food-table {
+    overflow-x: auto;
+}
+
+.food-table td img {
+    width: 70px;
+    height: 55px;
+    object-fit: cover;
+    border-radius: 6px;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.umu-section {
+    background-color: #f2e1ce;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.umu-section img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+/* CONTACT PAGE */
+
+.contact-layout {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 45px;
+    align-items: start;
+}
+
+.contact-intro h2 {
+    font-size: 32px;
+}
+
+.contact-intro p {
+    font-size: 18px;
+}
+
+.flag {
+    font-size: 100px;
+    text-align: center;
+    margin-top: 30px;
+    width: 350px;
+    height: auto;
+    display: block;
+    border-radius: 10px;
+}
+
+.contact-form {
+    background-color: #f8efe4;
+    padding: 30px;
+    border: 1px solid #d8c5b0;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px #0002;
+}
+
+.contact-form label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 18px;
+    border: 1px solid #999;
+    border-radius: 6px;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+}
+
+.contact-form fieldset {
+    border: none;
+    margin-bottom: 20px;
+}
+
+.contact-form legend {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.contact-form .radio-option {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: normal;
+    margin-bottom: 8px;
+}
+
+.contact-form button {
+    width: 100%;
+    background-color: #850d16;
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 6px;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+.contact-form button:hover {
+    background-color: #b71925;
+}
+
+/* FOOTER */
+
+footer {
+    background-color: #001d30;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    flex-wrap: wrap;
+    padding: 25px 5%;
+    border-top: 8px solid #850d16;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    header {
+        justify-content: center;
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    .page-banner h1 {
+        font-size: 36px;
+    }
+
+    .page-banner p {
+        font-size: 18px;
+    }
+
+    .hero {
+        justify-content: center;
+        padding: 50px 5%;
+    }
+
+    .hero h1 {
+        font-size: 48px;
+    }
+
+    .hero h2 {
+        font-size: 28px;
+    }
+
+    .cards {
+        flex-direction: column;
+    }
+
+    .proverb h2 {
+        font-size: 27px;
+    }
+
+    .about-intro,
+    .culture-row {
+        flex-direction: column;
+    }
+
+    .about-intro img,
+    .culture-row img {
+        width: 100%;
+    }
+
+    .tradition-grid,
+    .food-layout,
+    .contact-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .container {
+        padding: 25px 15px;
+    }
+
+    .contact-form {
+        padding: 20px;
+    }
+}
